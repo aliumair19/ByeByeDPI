@@ -14,6 +14,7 @@
     <a href="https://github.com/romanvht/ByeByeDPI/blob/master/LICENSE"><img src="https://img.shields.io/github/license/romanvht/ByeByeDPI" alt="License" /></a>
     <a href="https://github.com/romanvht/ByeByeDPI"><img src="https://img.shields.io/github/languages/code-size/romanvht/ByeByeDPI" alt="GitHub code size in bytes"/></a>
   </p>
+  <p><a href="https://byebyedpi.app/">Independent website: ByeByeDPI.app</a></p>
 </div>
 
 An Android application that runs ByeDPI locally and redirects all traffic through it.
@@ -24,6 +25,10 @@ This application is not a VPN. It uses Android’s VPN mode to redirect traffic,
 
 The application has only one official website:
 https://byebyedpi.xyz
+
+### Independent Website
+
+[ByeByeDPI.app](https://byebyedpi.app/) is an independently maintained website under development for planned ByeByeDPI guides and resources. It is **not the application's official website** and is not affiliated with the original developer.
 
 ---
 
