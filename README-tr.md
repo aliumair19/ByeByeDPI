@@ -14,7 +14,7 @@
     <a href="https://github.com/romanvht/ByeByeDPI/blob/master/LICENSE"><img src="https://img.shields.io/github/license/romanvht/ByeByeDPI" alt="License" /></a>
     <a href="https://github.com/romanvht/ByeByeDPI"><img src="https://img.shields.io/github/languages/code-size/romanvht/ByeByeDPI" alt="GitHub code size in bytes"/></a>
   </p>
-  <p><a href="https://byebyedpi.app/">Bağımsız web sitesi: ByeByeDPI.app</a></p>
+  <p><a href="https://byebyedpi.app/">Bu fork'un resmî web sitesi: ByeByeDPI.app</a></p>
 </div>
 
 ByeDPI’yi yerel olarak çalıştıran ve tüm trafiği üzerinden yönlendiren bir Android uygulaması.
@@ -23,12 +23,11 @@ Kararlı çalışması için ayarların değiştirilmesi gerekebilir. Çeşitli 
 
 Bu uygulama bir VPN değildir. Trafiği yönlendirmek için Android’in VPN modunu kullanır, ancak hiçbir veriyi uzak bir sunucuya göndermez. Trafiği şifrelemez ve IP adresinizi gizlemez.
 
-Uygulamanın tek resmî web sitesi:
-https://byebyedpi.xyz
+Bu fork'un resmî web sitesi: [ByeByeDPI.app](https://byebyedpi.app/).
 
-### Bağımsız Web Sitesi
+### Bu fork'un web sitesi
 
-[ByeByeDPI.app](https://byebyedpi.app/), ByeByeDPI hakkında rehberler ve kaynaklar sunmak üzere geliştirilmekte olan bağımsız bir web sitesidir. **Uygulamanın resmî web sitesi değildir** ve orijinal geliştiriciyle bağlantılı değildir.
+[ByeByeDPI.app](https://byebyedpi.app/), bu bağımsız fork'un resmî web sitesidir ve bilgi ile rehberler sunmak için geliştirilmektedir. Bu fork, [romanvht/ByeByeDPI özgün projesini](https://github.com/romanvht/ByeByeDPI) temel alır. Web sitesi özgün projenin resmî sitesi değildir; özgün geliştiriciyle bağlantılı değildir veya onun onayını temsil etmez.
 
 ---
 
@@ -45,7 +44,7 @@ https://byebyedpi.xyz
 * Otomatik başlatmanın çalışması için ayarlardaki ilgili seçeneği etkinleştirin.
 * İzin isteğini kabul etmek için VPN bağlantısını en az bir kez başlatmanız önerilir.
 * Bundan sonra uygulama, cihaz açıldığında ayarlara bağlı olarak hizmeti VPN veya Proxy modunda otomatik olarak başlatır.
-* Topluluk tarafından hazırlanan kapsamlı kılavuz: [ByeByeDPI-Manual](https://byebyedpi.xyz)
+* Bu fork hakkında bilgi: [ByeByeDPI.app](https://byebyedpi.app/)
 
 ### Derleme
 
