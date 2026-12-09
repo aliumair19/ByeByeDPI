@@ -14,6 +14,7 @@
     <a href="https://github.com/romanvht/ByeByeDPI/blob/master/LICENSE"><img src="https://img.shields.io/github/license/romanvht/ByeByeDPI" alt="License" /></a>
     <a href="https://github.com/romanvht/ByeByeDPI"><img src="https://img.shields.io/github/languages/code-size/romanvht/ByeByeDPI" alt="GitHub code size in bytes"/></a>
   </p>
+  <p><a href="https://byebyedpi.app/">Bağımsız web sitesi: ByeByeDPI.app</a></p>
 </div>
 
 ByeDPI’yi yerel olarak çalıştıran ve tüm trafiği üzerinden yönlendiren bir Android uygulaması.
@@ -24,6 +25,10 @@ Bu uygulama bir VPN değildir. Trafiği yönlendirmek için Android’in VPN mod
 
 Uygulamanın tek resmî web sitesi:
 https://byebyedpi.xyz
+
+### Bağımsız Web Sitesi
+
+[ByeByeDPI.app](https://byebyedpi.app/), ByeByeDPI hakkında rehberler ve kaynaklar sunmak üzere geliştirilmekte olan bağımsız bir web sitesidir. **Uygulamanın resmî web sitesi değildir** ve orijinal geliştiriciyle bağlantılı değildir.
 
 ---
 
