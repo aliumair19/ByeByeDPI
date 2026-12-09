@@ -14,6 +14,7 @@
     <a href="https://github.com/romanvht/ByeByeDPI/blob/master/LICENSE"><img src="https://img.shields.io/github/license/romanvht/ByeByeDPI" alt="License" /></a>
     <a href="https://github.com/romanvht/ByeByeDPI"><img src="https://img.shields.io/github/languages/code-size/romanvht/ByeByeDPI" alt="GitHub code size in bytes"/></a>
   </p>
+  <p><a href="https://byebyedpi.app/">Независимый сайт: ByeByeDPI.app</a></p>
 </div>
 
 Приложение для Android, которое локально запускает ByeDPI и перенаправляет весь трафик через него.
@@ -23,6 +24,10 @@
 Приложение не является VPN. Оно использует VPN-режим на Android для перенаправления трафика, но не передает ничего на удаленный сервер. Оно не шифрует трафик и не скрывает ваш IP-адрес.
 
 У приложения есть единственный официальный сайт -> https://byebyedpi.xyz
+
+### Независимый сайт
+
+[ByeByeDPI.app](https://byebyedpi.app/) — независимый сайт в разработке с планируемыми инструкциями и материалами о ByeByeDPI. Это **не официальный сайт приложения**, и он не связан с оригинальным разработчиком.
 
 ---
 
