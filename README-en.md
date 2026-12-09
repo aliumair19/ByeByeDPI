@@ -14,7 +14,7 @@
     <a href="https://github.com/romanvht/ByeByeDPI/blob/master/LICENSE"><img src="https://img.shields.io/github/license/romanvht/ByeByeDPI" alt="License" /></a>
     <a href="https://github.com/romanvht/ByeByeDPI"><img src="https://img.shields.io/github/languages/code-size/romanvht/ByeByeDPI" alt="GitHub code size in bytes"/></a>
   </p>
-  <p><a href="https://byebyedpi.app/">Independent website: ByeByeDPI.app</a></p>
+  <p><a href="https://byebyedpi.app/">Official website for this fork: ByeByeDPI.app</a></p>
 </div>
 
 An Android application that runs ByeDPI locally and redirects all traffic through it.
@@ -23,12 +23,11 @@ For stable operation, you may need to adjust the settings. More information abou
 
 This application is not a VPN. It uses Android’s VPN mode to redirect traffic, but it does not send any data to a remote server. It does not encrypt your traffic or hide your IP address.
 
-The application has only one official website:
-https://byebyedpi.xyz
+Official website for this fork: [ByeByeDPI.app](https://byebyedpi.app/).
 
-### Independent Website
+### Website for this fork
 
-[ByeByeDPI.app](https://byebyedpi.app/) is an independently maintained website under development for planned ByeByeDPI guides and resources. It is **not the application's official website** and is not affiliated with the original developer.
+[ByeByeDPI.app](https://byebyedpi.app/) is the official website of this independently maintained fork, under development for information and guides. This fork is based on the [original romanvht/ByeByeDPI project](https://github.com/romanvht/ByeByeDPI). The website is not the upstream project's official website and is not affiliated with or endorsed by its developer.
 
 ---
 
@@ -45,7 +44,7 @@ https://byebyedpi.xyz
 * Enable the corresponding option in the settings to use automatic startup.
 * It is recommended to connect to the VPN once in order to accept the permission request.
 * After that, the application will automatically start the service when the device boots, depending on the selected mode: VPN or Proxy.
-* Comprehensive community guide: [ByeByeDPI-Manual](https://byebyedpi.xyz)
+* Information about this fork: [ByeByeDPI.app](https://byebyedpi.app/)
 
 ### Building
 
